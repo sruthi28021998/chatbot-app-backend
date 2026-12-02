@@ -3,8 +3,8 @@
 REST API and real-time server for an AI-powered chatbot.
 Built with Node.js, Express, MongoDB, Socket.io and an OpenAI-compatible AI API (Google Gemini).
 
-**Live API:** https://your-backend.onrender.com
-**Frontend repo:** https://github.com/<your-username>/chatbot-app-frontend
+**Live API:** https://chatbot-app-backend-et3l.onrender.com
+**Frontend repo:** https://github.com/sruthi28021998/chatbot-app-frontend.git
 
 ## Features
 - JWT authentication (register, login, session check)
@@ -30,7 +30,7 @@ Node.js, Express, MongoDB Atlas, Mongoose, Socket.io, JWT, bcryptjs, Helmet, exp
 ## Setup
 ```bash
 npm install
-cp .env.example .env
+cp .env
 npm run dev
 ```
 
